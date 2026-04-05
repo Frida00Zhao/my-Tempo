@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>古筝节拍器 | Guzheng Metronome</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@400;700&family=Outfit:wght@300;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="app-container">
+        <header class="header">
+            <h1>古筝节拍器</h1>
+            <p>Guzheng Metronome</p>
+        </header>
+
+        <div class="layout-flex">
+            <aside class="sidebar">
+                <h3>节拍</h3>
+                <button class="time-btn" data-beats="2">2/4 拍</button>
+                <button class="time-btn" data-beats="3">3/4 拍</button>
+                <button class="time-btn active" data-beats="4">4/4 拍</button>
+                <button class="time-btn" data-beats="3">3/8 拍</button>
+            </aside>
+
+            <div class="metronome-wrapper">
+            <div class="metronome-body">
+                <div class="pendulum-container">
+                    <div class="pendulum" id="pendulum">
+                        <div class="pendulum-weight"></div>
+                    </div>
+                </div>
+
+                <div class="display-panel">
+                    <div class="bpm-value" id="bpm-display">60</div>
+                    <div class="bpm-label">BPM</div>
+                </div>
+
+                <div class="controls-panel">
+                    <button class="control-btn minus-btn" id="minus-btn" aria-label="Decrease speed">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="5" y1="12" x2="19" y2="12"></line></svg>
+                    </button>
+                    
+                    <button class="play-btn" id="play-btn" aria-label="Play or Pause">
+                        <svg class="icon-play" viewBox="0 0 24 24" width="32" height="32" fill="currentColor"><polygon points="5 3 19 12 5 21 5 3"></polygon></svg>
+                        <svg class="icon-pause" viewBox="0 0 24 24" width="32" height="32" fill="currentColor" style="display: none;"><rect x="6" y="4" width="4" height="16"></rect><rect x="14" y="4" width="4" height="16"></rect></svg>
+                    </button>
+                    
+                    <button class="control-btn plus-btn" id="plus-btn" aria-label="Increase speed">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="12" y1="5" x2="12" y2="19"></line><line x1="5" y1="12" x2="19" y2="12"></line></svg>
+                    </button>
+                </div>
+            </div>
+            <div class="wood-base"></div>
+        </div>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
